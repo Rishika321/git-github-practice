@@ -1,6 +1,6 @@
 # Git & GitHub Practice
 
-A hands-on repository documenting my journey of learning Git and GitHub through practical exercises.
+This repository documents my practical journey of mastering Git and GitHub.
 
 ## Learning Objectives
 
