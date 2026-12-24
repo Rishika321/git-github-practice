@@ -37,6 +37,20 @@ This repository contains practical examples, command references, and documentati
 - `git push`: Upload local commits to GitHub.
 - `git pull`: Retrieve and integrate remote changes.
 
+## Git Workflow
+
+This repository follows a basic Git workflow:
+
+1. Create a branch for each new feature or task.
+2. Make changes and review them using `git diff`.
+3. Stage changes using `git add`.
+4. Commit changes with a descriptive message.
+5. Push the branch to GitHub.
+6. Open a Pull Request for review.
+7. Merge the Pull Request into the main branch.
+
+Issues are used to track tasks, and Pull Requests are used to propose and review changes.
+
 ## Author
 
 Rishika Raina
