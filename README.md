@@ -1,6 +1,6 @@
 # Git & GitHub Practice
 
-A practical workspace for exploring version control and collaborative software development.
+A practical workspace documenting my journey of mastering Git, GitHub, version control, and collaborative software development.
 
 ## Learning Objectives
 
