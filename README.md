@@ -22,6 +22,12 @@ This repository contains practical examples, command references, and documentati
 - GitHub
 - Windows PowerShell
 
+## Current Progress
+
+- Repository created and cloned successfully.
+- Practised Git add, commit, push, and amend.
+- Learned how to inspect changes and commit history.
+
 ## Author
 
 Rishika Raina
