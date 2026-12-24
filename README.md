@@ -28,15 +28,15 @@ This repository contains practical examples, command references, and documentati
 - Practised Git add, commit, push, and amend.
 - Learned how to inspect changes and commit history.
 
+## Git Commands Practised
+
+- `git clone`: Copy a remote repository locally.
+- `git status`: Check the current working tree.
+- `git add`: Stage changes.
+- `git commit`: Save changes in Git history.
+- `git push`: Upload local commits to GitHub.
+- `git pull`: Retrieve and integrate remote changes.
+
 ## Author
 
 Rishika Raina
-
-## Git Commands Practised
-
-- git clone: Copy a remote repository locally.
-- git status: Check the current working tree.
-- git add: Stage changes.
-- git commit: Save changes in Git history.
-- git push: Upload local commits to GitHub.
-- git pull: Retrieve and integrate remote changes.
