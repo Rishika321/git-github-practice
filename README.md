@@ -37,6 +37,17 @@ This repository contains practical examples, command references, and documentati
 - `git push`: Upload local commits to GitHub.
 - `git pull`: Retrieve and integrate remote changes.
 
+## Useful Git Commands and When to Use Them
+
+- `git branch`: Lists all local branches. Use it when you want to check which branches are available.
+- `git switch`: Switches to another branch. Use it when you want to work on a different task.
+- `git switch -c branch-name`: Creates and switches to a new branch. Use it when starting a new feature or task.
+- `git diff`: Shows the changes made to files. Use it before staging changes to review your work.
+- `git log`: Displays commit history. Use it when you want to see previous commits.
+- `git restore`: Discards unstaged changes in a file. Use it when you want to undo local modifications.
+- `git stash`: Temporarily saves uncommitted changes. Use it when you need to switch branches without committing your work.
+- `git merge`: Combines changes from another branch. Use it when you want to bring completed work into your current branch.
+
 ## Git Workflow
 
 This repository follows a basic Git workflow:
